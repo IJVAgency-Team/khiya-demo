@@ -1,0 +1,1139 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta name="robots" content="noindex, nofollow">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>KHIYA</title>
+<meta name="description" content="Prendas esenciales en 100% algodón pima peruano certificado. Hechas en Perú, con envíos a todo el país.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Mulish:wght@200;300;400;500;600&display=swap" rel="stylesheet">
+<style>
+/* ---------- base ---------- */
+*,*::before,*::after{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{
+  margin:0;
+  background:#FFFFFF;
+  color:#272622;
+  font-family:'Mulish',-apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif;
+  font-weight:300;
+  font-size:14px;
+  line-height:1.6;
+  -webkit-font-smoothing:antialiased;
+}
+img{display:block;max-width:100%;height:auto}
+a{color:inherit;text-decoration:none}
+button{font:inherit;color:inherit;background:none;border:0;padding:0;cursor:pointer}
+h1,h2,h3,p{margin:0}
+.vh{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+
+/* ---------- barra de anuncios ---------- */
+.ann{
+  position:relative;
+  background:#272622;
+  color:#FFFFFF;
+  padding:11px 0;
+  text-align:center;
+}
+.ann__text{
+  max-width:680px;
+  margin:0 auto;
+  font-size:10px;
+  line-height:1;
+  font-weight:400;
+  letter-spacing:2.2px;
+  text-transform:uppercase;
+  color:#FFFFFF;
+}
+.ann__arrow{
+  position:absolute;
+  top:50%;
+  width:14px;
+  height:14px;
+  margin-top:-7px;
+  color:#FFFFFF;
+  display:flex;
+  align-items:center;
+  justify-content:center;
+}
+.ann__arrow--prev{left:15px;transform:rotate(90deg)}
+.ann__arrow--next{right:15px;transform:rotate(-90deg)}
+
+/* ---------- header ---------- */
+.hdr{background:#FFFFFF}
+.hdr__top{
+  display:flex;
+  align-items:center;
+  justify-content:flex-end;
+  height:83px;
+  padding:0 40px 0 0;
+  border-bottom:1px solid #272622;
+}
+.hdr__logo{display:block;margin-right:5.5px;line-height:0}
+.hdr__logo img{width:60px;height:60px}
+.hdr__btn{display:flex;align-items:center;justify-content:center;width:44px;height:44px;color:#272622}
+.hdr__btn svg{width:22px;height:22px;display:block}
+.hdr__account{
+  display:flex;align-items:center;justify-content:center;
+  width:15px;height:17px;color:#272622;
+  margin:0 13.75px 0 12.95px;
+}
+.hdr__account svg{width:15px;height:17px;display:block}
+.hdr__burger,.hdr__search-m{display:none}
+
+.hdr__nav{
+  display:flex;
+  align-items:center;
+  height:36px;
+  padding-left:29.8px;
+}
+.hdr__nav a{
+  display:inline-block;
+  padding:0 10.2px;
+  font-size:11.52px;
+  line-height:19.25px;
+  font-weight:300;
+  letter-spacing:1.84px;
+  text-transform:uppercase;
+  color:#272622;
+}
+
+/* ---------- hero ---------- */
+.hero{position:relative;width:100%;height:90vh;min-height:420px;overflow:hidden;background:#F3ECE2}
+.hero picture{display:block;width:100%;height:100%}
+.hero img{width:100%;height:100%;object-fit:cover;object-position:center 25%;display:block}
+.hero__overlay{position:absolute;inset:0;background:rgba(39,38,34,0.15)}
+.hero__content{position:absolute;left:0;right:0;bottom:8%;text-align:center;color:#FFFFFF;padding:0 24px}
+.hero__title{
+  font-size:clamp(20px,2.4vw,34px);
+  font-weight:400;
+  letter-spacing:0.42em;
+  text-transform:uppercase;
+  margin:0 0 10px;
+  line-height:1.5;
+}
+.hero__sub{
+  font-size:11px;
+  letter-spacing:0.28em;
+  text-transform:uppercase;
+  opacity:.9;
+  margin:0 0 26px;
+  font-weight:300;
+  line-height:1.6;
+}
+
+/* ---------- split: el origen ---------- */
+.sp{background:#FFFFFF;padding:24px 8px}
+.sp__row{display:grid;grid-template-columns:48% 1fr;gap:8px;align-items:stretch}
+.sp__media{position:relative;overflow:hidden;aspect-ratio:3/4;background:#EFEAE2;line-height:0}
+.sp__media img{width:100%;height:100%;object-fit:cover;object-position:center center}
+.sp__scrim{display:none}
+.sp__side{display:flex;align-items:center;justify-content:center;padding:40px 5%;color:#272622}
+.sp__inner{max-width:320px;width:100%;text-align:center}
+.sp__eyebrow{font-size:9.5px;letter-spacing:0.34em;text-transform:uppercase;opacity:.45;margin:0 0 22px;font-weight:400;line-height:1.6}
+.sp__quote{font-size:18px;line-height:1.95;font-weight:300;letter-spacing:0.05em;margin:0}
+.sp__iso{display:block;margin:36px auto 0;width:44px;height:auto;opacity:.55}
+
+/* ---------- manifiesto ---------- */
+.mf{background:#F3ECE2;padding:104px 24px;text-align:center}
+.mf__inner{max-width:720px;margin:0 auto}
+.mf__quote{font-size:clamp(17px,2vw,25px);line-height:1.75;font-weight:300;color:#272622;margin:0 0 22px;letter-spacing:0.02em}
+.mf__body{font-size:13.5px;line-height:2;font-weight:300;color:#272622;opacity:.78;margin:0 auto;max-width:600px}
+.mf__link{
+  display:inline-block;margin-top:30px;font-size:10.5px;letter-spacing:0.26em;
+  text-transform:uppercase;color:#272622;border-bottom:1px solid currentColor;padding-bottom:5px;
+}
+
+/* ---------- pack: hechas para repetirse ---------- */
+.pk{background:#F3ECE2;padding:40px 8px}
+.pk__pair{display:grid;grid-template-columns:1fr 1fr;gap:8px}
+.pk__fr{position:relative;overflow:hidden;aspect-ratio:1/1;background:#EFEAE2;display:block;line-height:0}
+.pk__fr img{width:100%;height:100%;object-fit:cover;display:block;transition:opacity .4s ease}
+.pk__fr:hover img{opacity:.88}
+.pk__fr--1 img{object-position:center 30%}
+.pk__fr--2 img{object-position:center 25%;transform:scale(1.25);transform-origin:center 25%}
+.pk__txt{text-align:center;color:#272622;display:block;padding:48px 24px 0}
+.pk__eyebrow{font-size:10px;letter-spacing:0.32em;text-transform:uppercase;opacity:.5;margin:0 0 18px;line-height:1.6}
+.pk__h{
+  font-size:clamp(18px,2.1vw,28px);font-weight:300;letter-spacing:0.18em;text-transform:uppercase;
+  margin:0 0 16px;display:inline-block;border-bottom:1px solid transparent;padding-bottom:6px;
+  transition:border-color .35s ease;
+}
+.pk__txt:hover .pk__h{border-bottom-color:currentColor}
+.pk__p{font-size:13px;font-weight:300;line-height:1.9;opacity:.75;margin:0 auto;max-width:400px}
+
+/* ---------- the essentials ---------- */
+.ess{background:#FFFFFF;padding:96px 40px 104px}
+.ess__h{
+  font-size:clamp(18px,2.1vw,28px);font-weight:300;letter-spacing:0.18em;text-transform:uppercase;
+  text-align:center;margin:0 0 8px;color:#272622;
+}
+.ess__p{font-size:13px;font-weight:300;line-height:1.9;opacity:.7;text-align:center;margin:0 auto 54px;max-width:420px}
+.ess__grid{display:grid;grid-template-columns:repeat(3,1fr);gap:8px 8px;max-width:1360px;margin:0 auto}
+.card{display:block;color:#272622}
+.card__media{position:relative;overflow:hidden;aspect-ratio:2/3;background:#EFEAE2;line-height:0}
+.card__media img{width:100%;height:100%;object-fit:cover;display:block;transition:opacity .4s ease}
+.card:hover .card__media img{opacity:.9}
+.card__name{font-size:12.5px;font-weight:300;letter-spacing:0.06em;margin:16px 0 4px;line-height:1.5}
+.card__price{font-size:12.5px;font-weight:300;letter-spacing:0.04em;opacity:.6;margin:0;line-height:1.5}
+
+/* ---------- footer ---------- */
+.ftr{background:#FFFFFF;color:#272622}
+.ftr__main{
+  display:grid;grid-template-columns:1fr 1fr;gap:24px;
+  padding:56px 40px 40px;align-items:center;
+}
+.ftr__h{font-size:13px;line-height:1.2;font-weight:400;margin:0 0 8px;letter-spacing:0}
+.ftr__p{font-size:14px;font-weight:300;line-height:1.6;margin:0}
+.signup{position:relative;max-width:520px;margin-left:auto;width:100%}
+.signup input{
+  width:100%;
+  font-family:inherit;font-size:14px;font-weight:300;
+  color:#6B6862;background:#FFFFFF;
+  border:1px solid #E5DED4;border-radius:0;
+  padding:15px 48px 15px 16px;
+}
+.signup input::placeholder{color:#6B6862;opacity:1}
+.signup input:focus{outline:none;border-color:#272622}
+.signup button{
+  position:absolute;right:0;top:0;bottom:0;width:46px;
+  display:flex;align-items:center;justify-content:center;color:#6B6862;
+}
+.signup button svg{width:20px;height:20px;display:block}
+.ftr__utils{
+  display:flex;align-items:center;gap:24px;
+  margin:0 40px;padding:20px 0 48px;
+  border-top:1px solid #E5DED4;
+  font-size:11.2px;font-weight:300;line-height:1.6;
+}
+.ftr__utils .ftr__ig{margin-left:auto;display:flex;align-items:center;color:#272622}
+.ftr__utils .ftr__ig svg{width:20px;height:20px;fill:currentColor;display:block}
+
+/* ---------- móvil ---------- */
+@media (max-width:749px){
+  .ann__text{max-width:none;padding:0 44px}
+  .ann__arrow--prev{left:15.25px}
+  .ann__arrow--next{right:15.25px}
+
+  .hdr__top{
+    display:grid;
+    grid-template-columns:44px 44px 1fr 44px 44px;
+    align-items:center;
+    height:60px;
+    padding:0 2px 0 0;
+    border-bottom:0;
+  }
+  .hdr__burger{display:flex;align-items:center;justify-content:center;grid-column:1;width:44px;height:44px;margin-left:1px;color:#272622}
+  .hdr__burger svg{width:14px;height:14px;display:block}
+  .hdr__search-m{display:flex;align-items:center;justify-content:center;grid-column:2;width:44px;height:44px;color:#272622}
+  .hdr__search-m svg{width:22px;height:22px;display:block}
+  .hdr__logo{grid-column:3;justify-self:center;margin:0}
+  .hdr__logo img{width:56px;height:56px}
+  .hdr__search{display:none}
+  .hdr__account{grid-column:4;justify-self:center;margin:0;position:relative;top:-1px}
+  .hdr__bag{grid-column:5;justify-self:center}
+  .hdr__nav{display:none}
+
+  .hero{height:75vh;min-height:380px}
+  .hero img{object-position:center 30%}
+  .hero__title{letter-spacing:0.3em;font-size:17px}
+  .hero__sub{font-size:9.5px;letter-spacing:0.22em;margin-bottom:20px}
+
+  .sp{padding:0 4px 32px}
+  .sp__row{display:block;position:relative}
+  .sp__media{aspect-ratio:4/5}
+  .sp__media img{object-position:center center;filter:brightness(1.15) contrast(0.95)}
+  .sp__scrim{display:block;position:absolute;inset:0;background:rgba(255,255,255,0.55);z-index:1;pointer-events:none}
+  .sp__side{position:absolute;inset:0;z-index:2;padding:0 28px;align-items:center;pointer-events:none}
+  .sp__inner{max-width:220px}
+  .sp__quote{font-size:13px;line-height:2.05}
+  .sp__eyebrow{opacity:.75;font-size:8.5px;margin:0 0 16px}
+  .sp__iso{width:35px;margin-top:25px}
+
+  .mf{padding:72px 24px}
+
+  .pk{padding:24px 4px 48px}
+  .pk__pair{gap:4px}
+  .pk__txt{padding:44px 20px 0}
+
+  .ess{padding:56px 16px 64px}
+  .ess__p{margin-bottom:34px}
+  .ess__grid{grid-template-columns:repeat(2,1fr);gap:4px}
+  .card__name{margin-top:12px}
+
+  .ftr__main{grid-template-columns:1fr;gap:20px;padding:44px 16px 32px}
+  .signup{max-width:none;margin-left:0}
+  .ftr__utils{margin:0 16px;padding:20px 0 40px;flex-wrap:wrap;gap:16px}
+}
+</style>
+</head>
+<body>
+
+<!-- barra de anuncios (en el original es un carrusel de 2 mensajes; aquí queda estático) -->
+<aside class="ann">
+  <span class="ann__arrow ann__arrow--prev" aria-hidden="true">
+    <svg width="14" height="14" viewBox="0 0 14 14" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M11 5.5L7 9.5L3 5.5" stroke="currentColor" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/></svg>
+  </span>
+  <p class="ann__text">100% algodón pima peruano, la fibra que el mundo importa</p>
+  <span class="ann__arrow ann__arrow--next" aria-hidden="true">
+    <svg width="14" height="14" viewBox="0 0 14 14" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M11 5.5L7 9.5L3 5.5" stroke="currentColor" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/></svg>
+  </span>
+</aside>
+
+<header class="hdr">
+  <h1 class="vh">KHIYA</h1>
+  <div class="hdr__top">
+
+    <button class="hdr__burger" type="button" aria-label="Menú">
+      <svg viewBox="0 0 14 14" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+        <path d="M1 3.5H13" stroke="currentColor" stroke-width="1" stroke-linecap="round"/>
+        <path d="M1 10.5H13" stroke="currentColor" stroke-width="1" stroke-linecap="round"/>
+      </svg>
+    </button>
+
+    <button class="hdr__search-m" type="button" aria-label="Buscar">
+      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 20 20" fill="none" aria-hidden="true">
+        <circle cx="9" cy="9" r="4.75" stroke="currentColor" stroke-width="1"/>
+        <path stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1" d="m12.5 12.5 3.25 3.25"/>
+      </svg>
+    </button>
+
+    <a class="hdr__logo" href="#" aria-label="KHIYA">
+      <img src="./assets/khiya-logo-header.png" alt="KHIYA logotipo" width="60" height="60">
+    </a>
+
+    <button class="hdr__btn hdr__search" type="button" aria-label="Buscar">
+      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 20 20" fill="none" aria-hidden="true">
+        <circle cx="9" cy="9" r="4.75" stroke="currentColor" stroke-width="1"/>
+        <path stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1" d="m12.5 12.5 3.25 3.25"/>
+      </svg>
+    </button>
+
+    <button class="hdr__account" type="button" aria-label="Cuenta">
+      <svg xmlns="http://www.w3.org/2000/svg" width="15" height="17" viewBox="0 0 15 17" fill="none" aria-hidden="true">
+        <path stroke="currentColor" stroke-linejoin="round" stroke-width="1" d="M10.375 3.813a3.063 3.063 0 1 1-6.125 0 3.063 3.063 0 0 1 6.125 0ZM7.313 9.5c-3.667 0-6.24 2.691-6.563 6.125h13.125C13.552 12.191 10.979 9.5 7.312 9.5Z"/>
+      </svg>
+    </button>
+
+    <button class="hdr__btn hdr__bag" type="button" aria-label="Carrito">
+      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 20 20" fill="none" aria-hidden="true">
+        <path stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1" d="M3.392 6.875h13.216v8.016c0 .567-.224 1.112-.624 1.513-.4.402-.941.627-1.506.627H5.522a2.13 2.13 0 0 1-1.506-.627 2.15 2.15 0 0 1-.624-1.513zM8.818 2.969h2.333c.618 0 1.211.247 1.649.686a2.35 2.35 0 0 1 .683 1.658v1.562H6.486V5.313c0-.622.246-1.218.683-1.658a2.33 2.33 0 0 1 1.65-.686"/>
+      </svg>
+    </button>
+
+  </div>
+
+  <nav class="hdr__nav" aria-label="Principal">
+    <a href="#">Shop</a>
+    <a href="#">About</a>
+    <a href="#">Contact</a>
+  </nav>
+</header>
+
+<section class="hero">
+  <picture>
+    <source media="(max-width: 749px)" srcset="./assets/download_93a60cea-51b7-4ec2-b573-7f62b1109ce8.jpg">
+    <img src="./assets/download_4276f422-7870-4454-ba36-33f46010669d.jpg" alt="Soft by Nature" width="2400" height="1600" fetchpriority="high">
+  </picture>
+  <div class="hero__overlay"></div>
+  <div class="hero__content">
+    <h2 class="hero__title">Soft by Nature</h2>
+    <p class="hero__sub">From the finest fibers of Peru</p>
+  </div>
+</section>
+
+<section class="sp">
+  <div class="sp__row">
+    <div class="sp__media">
+      <img src="./assets/download_6b4e4eff-0619-446b-998b-bc41394232d8.jpg" alt="KHIYA — el origen" loading="lazy" width="2847" height="4271">
+      <span class="sp__scrim"></span>
+    </div>
+    <div class="sp__side">
+      <div class="sp__inner">
+        <p class="sp__eyebrow">El origen</p>
+        <p class="sp__quote">Lo esencial no busca atención, permanece.</p>
+        <img class="sp__iso" src="./assets/download_b017f73b-9f44-439d-b710-3467e99f4638.png" alt="KHIYA" loading="lazy" width="120" height="120">
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="mf">
+  <div class="mf__inner">
+    <p class="mf__quote">Esencia, calidad &amp; origen.</p>
+    <div class="mf__body">
+      <p>Diseñamos prendas que nacen del algodón pima peruano y se perfeccionan con tecnología textil, porque lo verdadero se siente en la suavidad, en cómo cae, en cómo permanece.</p>
+    </div>
+    <a class="mf__link" href="#">Conoce Khiya</a>
+  </div>
+</section>
+
+<section class="pk">
+  <div class="pk__pair">
+    <a class="pk__fr pk__fr--1" href="#"><img src="./assets/download_957000f1-4139-4ea3-a325-9faaf420f74e.jpg" alt="Hechas para repetirse" loading="lazy" width="3685" height="2073"></a>
+    <a class="pk__fr pk__fr--2" href="#"><img src="./assets/download_1486d070-bd40-4551-afee-72d7044ce1ba.jpg" alt="Hechas para repetirse" loading="lazy" width="1200" height="1800"></a>
+  </div>
+  <a class="pk__txt" href="#">
+    <p class="pk__eyebrow">Envío gratis desde dos prendas</p>
+    <h2 class="pk__h">Hechas para repetirse</h2>
+    <p class="pk__p">La base de todos tus looks. En 100% algodón pima peruano.</p>
+  </a>
+</section>
+
+<section class="ess">
+  <h2 class="ess__h">The Essentials</h2>
+  <p class="ess__p">En 100% algodón pima peruano.</p>
+  <div class="ess__grid">
+
+    <a class="card" href="#">
+      <div class="card__media"><img src="./assets/download_2866dc0a-47c4-43d0-b3fe-5a5c5e3226c2.jpg" alt="All Day Blanco" loading="lazy" width="352" height="528"></div>
+      <p class="card__name">All Day Blanco</p>
+      <p class="card__price">S/. 89.00</p>
+    </a>
+
+    <a class="card" href="#">
+      <div class="card__media"><img src="./assets/download_9725d8d7-528a-4666-96dc-98294361612a.jpg" alt="All Day Negro" loading="lazy" width="352" height="528"></div>
+      <p class="card__name">All Day Negro</p>
+      <p class="card__price">S/. 89.00</p>
+    </a>
+
+    <a class="card" href="#">
+      <div class="card__media"><img src="./assets/download_09af3949-9955-4890-be57-f651a42a7491.jpg" alt="Essential Classic Blanco" loading="lazy" width="1200" height="1800"></div>
+      <p class="card__name">Essential Classic Blanco</p>
+      <p class="card__price">S/. 89.00</p>
+    </a>
+
+    <a class="card" href="#">
+      <div class="card__media"><img src="./assets/download_1486d070-bd40-4551-afee-72d7044ce1ba.jpg" alt="Essential Classic Negro" loading="lazy" width="1200" height="1800"></div>
+      <p class="card__name">Essential Classic Negro</p>
+      <p class="card__price">S/. 89.00</p>
+    </a>
+
+    <a class="card" href="#">
+      <div class="card__media"><img src="./assets/download_9c1d6d80-d70b-4a4e-ba59-445699a4efe0.jpg" alt="High Fit Blanco" loading="lazy" width="1023" height="1537"></div>
+      <p class="card__name">High Fit Blanco</p>
+      <p class="card__price">S/. 99.00</p>
+    </a>
+
+    <a class="card" href="#">
+      <div class="card__media"><img src="./assets/download_c77f7b7c-98c6-48af-a3a1-f18c041540cb.jpg" alt="High Fit Negro" loading="lazy" width="1200" height="1800"></div>
+      <p class="card__name">High Fit Negro</p>
+      <p class="card__price">S/. 99.00</p>
+    </a>
+
+  </div>
+</section>
+
+<footer class="ftr">
+  <div class="ftr__main">
+    <div>
+      <h2 class="ftr__h">Únete a nuestra lista</h2>
+      <p class="ftr__p">Acceso exclusivo y anticipado a nuestros productos.</p>
+    </div>
+    <div class="signup">
+      <label class="vh" for="ftr-email">Correo electrónico</label>
+      <input id="ftr-email" type="email" placeholder="Dirección de correo electrónico" autocomplete="off">
+      <button type="button" aria-label="Registrarse">
+        <svg viewBox="0 0 20 20" xmlns="http://www.w3.org/2000/svg" aria-hidden="true"><path clip-rule="evenodd" fill-rule="evenodd" fill="currentColor" d="m11.246 5.31759c.0322-.07821.0833-.14723.1486-.20093.0654-.0537.143-.09041.2259-.10686.083-.01645.1688-.01214.2497.01257.0808.0247.1544.06902.214.12902l4.104 4.104c.0478.04765.0857.10426.1115.16659.0259.06232.0392.12913.0392.19661 0 .06747-.0133.13429-.0392.19661-.0258.06233-.0637.11893-.1115.16659l-4.104 4.10401c-.0963.0963-.227.1504-.3632.1504s-.2669-.0541-.3632-.1504-.1504-.227-.1504-.3632.0541-.2669.1504-.3632l3.2288-3.2278h-11.0736c-.13606 0-.26654-.0541-.36275-.15027-.0962-.0962-.15025-.22669-.15025-.36274 0-.13606.05405-.26654.15025-.36275.09621-.0962.22669-.15025.36275-.15025h11.0736l-3.2288-3.2278c-.0721-.07178-.1212-.16335-.1411-.2631s-.0097-.20316.0293-.2971z"/></svg>
+      </button>
+    </div>
+  </div>
+
+  <div class="ftr__utils">
+    <span>© 2026 <a href="#">KHIYA</a></span>
+    <span>Términos y políticas</span>
+    <a class="ftr__ig" href="#" aria-label="Instagram">
+      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 20 20" aria-hidden="true"><path fill-rule="evenodd" clip-rule="evenodd" d="M13.23 3.492c-.84-.037-1.096-.046-3.23-.046-2.144 0-2.39.01-3.238.055-.776.027-1.195.164-1.487.273a2.43 2.43 0 0 0-.912.593 2.486 2.486 0 0 0-.602.922c-.11.282-.238.702-.274 1.486-.046.84-.046 1.095-.046 3.23 0 2.134.01 2.39.046 3.229.004.51.097 1.016.274 1.495.145.365.319.639.602.913.282.282.538.456.92.602.474.176.974.268 1.479.273.848.046 1.103.046 3.238.046 2.134 0 2.39-.01 3.23-.046.784-.036 1.203-.164 1.486-.273.374-.146.648-.329.921-.602.283-.283.447-.548.602-.922.177-.476.27-.979.274-1.486.037-.84.046-1.095.046-3.23 0-2.134-.01-2.39-.055-3.229-.027-.784-.164-1.204-.274-1.495a2.43 2.43 0 0 0-.593-.913 2.604 2.604 0 0 0-.92-.602c-.284-.11-.703-.237-1.488-.273ZM6.697 2.05c.857-.036 1.131-.045 3.302-.045 1.1-.014 2.202.001 3.302.045.664.014 1.321.14 1.943.374a3.968 3.968 0 0 1 1.414.922c.41.397.728.88.93 1.414.23.622.354 1.279.365 1.942C18 7.56 18 7.824 18 10.005c0 2.17-.01 2.444-.046 3.292-.036.858-.173 1.442-.374 1.943-.2.53-.474.976-.92 1.423a3.896 3.896 0 0 1-1.415.922c-.51.191-1.095.337-1.943.374-.857.036-1.122.045-3.302.045-2.171 0-2.445-.009-3.302-.055-.849-.027-1.432-.164-1.943-.364a4.152 4.152 0 0 1-1.414-.922 4.128 4.128 0 0 1-.93-1.423c-.183-.51-.329-1.085-.365-1.943C2.009 12.45 2 12.167 2 10.004c0-2.161 0-2.435.055-3.302.027-.848.164-1.432.365-1.942a4.44 4.44 0 0 1 .92-1.414 4.18 4.18 0 0 1 1.415-.93c.51-.183 1.094-.33 1.943-.366Zm.427 4.806a4.105 4.105 0 1 1 5.805 5.805 4.105 4.105 0 0 1-5.805-5.805Zm1.882 5.371a2.668 2.668 0 1 0 2.042-4.93 2.668 2.668 0 0 0-2.042 4.93Zm5.922-5.942a.958.958 0 1 1-1.355-1.355.958.958 0 0 1 1.355 1.355Z"/></svg>
+    </a>
+  </div>
+</footer>
+
+  <div data-ijv-demo-badge style="position:relative;z-index:1;padding:14px 16px 90px;text-align:center;font:400 12px/1.5 system-ui,-apple-system,'Segoe UI',Roboto,sans-serif;color:#94a3b8;background:#0f172a">
+    Demo preparada por <a href="https://ijvagency.com/" target="_blank" rel="noopener noreferrer" style="color:#cbd5e1;text-decoration:underline">IJV Agency</a> para KHIYA — sitio de muestra, no es la web oficial.
+  </div>
+  <script>
+window["khiyaAgentConfig"] = Object.assign(window["khiyaAgentConfig"] || {}, { webhook: "https://meta.ijvagency.com/webhook/khiya-demo-agent", leadsWebhook: "https://meta.ijvagency.com/webhook/khiya-demo-leads" });
+/* ============================================================================
+ * KHIYA — Widget de chat embebible (IJV Agency)
+ * ----------------------------------------------------------------------------
+ * Generado por IJV Factory — NO editar a mano: cambios van al factory.config.json
+ * y se regenera. Patrón canónico extraído de mmdent/widget/agent.js.
+ *
+ * Distribución recomendada vía jsDelivr (repo público):
+ *   https://cdn.jsdelivr.net/gh/nachojr2003/khiya-site@main/widget/agent.js
+ *
+ * Uso en el sitio del cliente:
+ *   <script>
+ *     window.khiyaAgentConfig = { }; // overrides opcionales — los defaults van embebidos
+ *   <\/script>
+ *   <script src=".../widget/agent.js" defer><\/script>
+ *
+ * Sin dependencias externas. IIFE puro, vanilla JS (ES5).
+ * ============================================================================ */
+(function () {
+  'use strict';
+
+  /* ---------------- Config con DEFAULTS embebidos (regla #11: si el
+   * integrador pasa config parcial, NADA queda undefined) ---------------- */
+  var DEFAULTS = {
+    n8nBase:        "https://meta.ijvagency.com",
+    webhook:        null,
+    leadsWebhook:   null,
+    privacyUrl:     '/politica-privacidad',
+    logoUrl:        "https://khiya-demo.vercel.app/assets/khiya-logo-widget.png",
+    primary:        '#272622',
+    secondary:      '#504E46',
+    accent:         '#F3ECE2',
+    fontFamily:     "Mulish,system-ui,-apple-system,'Segoe UI',sans-serif,'Segoe UI Emoji','Apple Color Emoji','Noto Color Emoji'",
+    timeoutMs:      45000,   /* >= 30s: queries con RAG completo cortan a 15s (regla #10).
+                              * 45000 y no 40000: la espera real que ve el usuario es
+                              * timeoutMs × (1 + maxRetries), así que el knob que importa
+                              * es maxRetries. Un turno vivo nunca llega a 40s (RAG p99
+                              * ~10s + self-call del retry-on-empty ~5s, regla #84): entre
+                              * 40 y 45 solo cambia cuánto tarda en rendirse lo ya muerto. */
+    maxRetries:     1,
+    typewriter:     true,
+    typewriterCps:  90,
+    agentName:      "Alma",
+    clientName:     "KHIYA",
+    /* Subtítulo del encabezado: dice a QUÉ ATIENDE el agente, nunca qué es. Una
+     * etiqueta de bot aquí lo delata antes de que escriba una palabra (regla
+     * #114). Se personaliza con `agente.subtitulo_widget` en el config. */
+    headerSubtitle: "Asistente de KHIYA",
+
+
+    welcomeMessage: "Bienvenida a KHIYA, qué lindo tenerte por aquí. Soy Alma: creamos esenciales pensados para acompañarte todos los días, con la suavidad y la calidad de nuestro algodón pima peruano.\n\n¿Te ayudo a elegir el tuyo?"
+  };
+  var CFG = window.khiyaAgentConfig = window.khiyaAgentConfig || {};
+  for (var k in DEFAULTS) { if (CFG[k] === undefined || CFG[k] === null) CFG[k] = DEFAULTS[k]; }
+  if (!CFG.webhook)      CFG.webhook      = CFG.n8nBase + '/webhook/khiya-agent';
+  if (!CFG.leadsWebhook) CFG.leadsWebhook = CFG.n8nBase + '/webhook/khiya-leads';
+
+  var QUICK_BUTTONS = [{"label":"Ver los tres modelos","mensaje":"¿Qué modelos tienen y cuánto cuestan?"},{"label":"¿Cuál es mi talla?","mensaje":"Quiero saber qué talla me queda, ¿me pasas las medidas?"},{"label":"Quiero hacer un pedido","mensaje":"Quiero pedir una prenda"}];
+
+  /* ---------------- Utilidades ---------------- */
+  function escapeHtml(s) {
+    return String(s == null ? '' : s)
+      .replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;')
+      .replace(/"/g, '&quot;').replace(/'/g, '&#39;');
+  }
+  function parseMd(text) {
+    var s = escapeHtml(text);
+    s = s.replace(/```([\s\S]*?)```/g, function (_, c) { return '<pre>' + c + '</pre>'; });
+    s = s.replace(/`([^`]+)`/g, '<code>$1</code>');
+    s = s.replace(/\*\*([^*]+)\*\*/g, '<strong>$1</strong>');
+    s = s.replace(/(^|[^*])\*([^*\n]+)\*/g, '$1<em>$2</em>');
+    s = s.replace(/\[([^\]]+)\]\((https?:[^)]+)\)/g,
+      '<a href="$2" target="_blank" rel="noopener">$1</a>');
+    s = s.replace(/(^|\s)(https?:\/\/[^\s<]+)/g,
+      '$1<a href="$2" target="_blank" rel="noopener">$2</a>');
+    s = s.replace(/(^|\n)- (.+)/g, '$1<li>$2</li>');
+    s = s.replace(/(<li>[\s\S]*?<\/li>)(?!\s*<li>)/g, '<ul>$1</ul>');
+    /* Regla #27: strip de placeholders alucinados por el LLM.
+       Restringido a placeholders CONOCIDOS: un strip genérico \[[a-z_]+\]
+       borraba texto legítimo entre corchetes (ej. "[PDF]", "[borrador]"). */
+    s = s.replace(/\{\{[^}]+\}\}/g, '').replace(/\{first_name\}/gi, '')
+      .replace(/\[(nombre|name|first_name|usuario|user)\]/gi, '');
+    /* Segunda capa: MARCAS INTERNAS del sistema. El nodo Finalize del workflow ya
+       las strippea; esto es la red por si un turno las deja pasar — el usuario
+       jamás debe leer "[CONSENT_OK]" ni "[PENDIENTE CLIENTE: precio]".
+       Lista EXPLÍCITA a propósito: un \[[A-Z_]{3,}\] genérico borraría texto
+       legítimo del negocio ("[PDF]", "[IVA]", "[RUC]") — misma lección que el
+       strip de placeholders de arriba (regla #27). Marca nueva en un workflow
+       ⇒ agregarla también aquí. */
+    s = s.replace(/\[\/?(CONSENT_OK|CONSENT|HANDOFF|ESCALATED|ESCALAR|LEAD_OK|NO_KB|IMG:[^\]]*|PENDIENTE[^\]]*)\]/gi, '');
+    s = s.replace(/\n{2,}/g, '</p><p>').replace(/\n/g, '<br>');
+    return '<p>' + s + '</p>';
+  }
+
+  /* ---------------- Fotos dentro del mensaje del agente ----------------
+   * Contrato (genérico, sirve para cualquier cliente que mande imágenes): si una
+   * línea del mensaje contiene SOLO una URL de imagen, esa línea se pinta como
+   * <img> y el resto del texto fluye normal. Cualquier otra URL sigue siendo un
+   * enlace de texto, como siempre.
+   *
+   * Se eligió URL cruda y no un marcador propio a propósito: si algo falla, el
+   * peor caso es que se vea una URL (feo pero funcional); un marcador roto se
+   * leería como basura. Y el `finalize` de los workflows no lo strippearía.
+   *
+   * Seguridad: SOLO https + extensión de imagen conocida. La regex no admite
+   * espacios, comillas ni `<`/`>`, así que no hay forma de colar `javascript:`,
+   * `data:` ni un atributo extra; además la URL se asigna por PROPIEDAD
+   * (img.src = …), nunca concatenada dentro de innerHTML. */
+  var RE_FOTO     = /^https:\/\/[^\s<>"']+\.(?:webp|jpe?g|png)(?:\?[^\s<>"']*)?$/i;
+  var RE_HAY_FOTO = /^[ \t]*https:\/\/[^\s<>"']+\.(?:webp|jpe?g|png)(?:\?[^\s<>"']*)?[ \t\r]*$/im;
+
+  function splitFotos(text) {
+    var out = [], buf = [];
+    function cierra() {
+      var t = buf.join('\n').replace(/^\n+/, '').replace(/\n+$/, '');
+      if (t.replace(/\s/g, '')) out.push({ tipo: 'texto', texto: t });
+      buf = [];
+    }
+    String(text == null ? '' : text).split('\n').forEach(function (l) {
+      var s = l.trim();
+      if (RE_FOTO.test(s)) { cierra(); out.push({ tipo: 'foto', url: s }); }
+      else buf.push(l);
+    });
+    cierra();
+    return out;
+  }
+  /* Texto sin las líneas de foto. Si no hay fotos devuelve el original TAL CUAL
+   * (idéntico byte a byte): así el camino de siempre no cambia en nada. */
+  function sinFotos(text) {
+    var s = String(text == null ? '' : text);
+    if (!RE_HAY_FOTO.test(s)) return s;
+    var out = [], bl = splitFotos(s);
+    for (var i = 0; i < bl.length; i++) if (bl[i].tipo === 'texto') out.push(bl[i].texto);
+    return out.join('\n\n');
+  }
+  /* alt descriptivo desde el nombre del archivo: ".../dormitorio-1.webp" -> "Foto: dormitorio 1" */
+  function altFoto(url) {
+    var n = url.split('?')[0].split('/').pop().replace(/\.[a-z]+$/i, '').replace(/[-_]+/g, ' ').trim();
+    return n ? ('Foto: ' + n) : 'Foto';
+  }
+  /* Regla #95: si la foto 404ea se oculta — jamás el ícono de imagen rota.
+   * Regla #19: el re-scroll al onload queda como red. Con el 4/3 reservado el
+   * alto ya es el final y no hace falta, pero si la foto real NO es 4:3 el alto
+   * cambia al cargar — ahí sí hay que volver a bajar (scrollToBottom trae el rAF
+   * que Safari/iOS necesita). */
+  function prepFoto(img) {
+    /* setProperty con prioridad `important` y no `style.display='none'` a secas:
+     * la regla .ijv-msg img.ijv-foto necesita `display:block!important` para
+     * ganarle al CSS anti-emoji (regla #15), y un display inline SIN important
+     * pierde contra ella — la foto rota quedaba visible. Verificado en vivo. */
+    var falla = function () {
+      if (img.style.setProperty) img.style.setProperty('display', 'none', 'important');
+      else img.style.display = 'none';
+    };
+    img.onerror = falla;
+    img.onload  = function () { scrollToBottom(); };
+    if (img.complete && img.naturalWidth === 0 && img.getAttribute('src')) falla();
+  }
+  /* Pinta el cuerpo de una burbuja del bot. Sin fotos ⇒ exactamente lo de antes. */
+  function renderBot(div, text) {
+    var s = String(text == null ? '' : text);
+    if (!RE_HAY_FOTO.test(s)) { div.innerHTML = parseMd(s); return; }
+    div.innerHTML = '';
+    if (div.className.indexOf('ijv-con-foto') < 0) div.className += ' ijv-con-foto';
+    var bl = splitFotos(s);
+    for (var i = 0; i < bl.length; i++) {
+      if (bl[i].tipo === 'foto') {
+        var img = document.createElement('img');
+        img.className = 'ijv-foto';
+        /* EAGER a propósito: `lazy` es para galerías largas fuera de pantalla.
+         * Aquí la foto entra al viewport en el mismo instante en que se pinta el
+         * mensaje, así que lazy solo agregaba latencia y dejaba un hueco blanco
+         * que se llenaba un segundo después. Son 1-2 fotos por mensaje. */
+        img.setAttribute('loading', 'eager');
+        img.setAttribute('fetchpriority', 'high');
+        img.setAttribute('decoding', 'async');
+        img.alt = altFoto(bl[i].url);
+        prepFoto(img);          /* handlers ANTES del src: un 404 instantáneo no se pierde */
+        img.src = bl[i].url;
+        div.appendChild(img);
+      } else {
+        /* Se desenvuelve el <p> del parseMd para que quede como hijo directo de
+         * .ijv-msg y le sigan aplicando los mismos estilos de siempre. */
+        var wrap = document.createElement('div');
+        wrap.innerHTML = parseMd(bl[i].texto);
+        while (wrap.firstChild) div.appendChild(wrap.firstChild);
+      }
+    }
+  }
+
+  function uuid() {
+    return 'xxxxxxxx-xxxx-4xxx-yxxx-xxxxxxxxxxxx'.replace(/[xy]/g, function (c) {
+      var r = Math.random() * 16 | 0, v = c === 'x' ? r : (r & 0x3 | 0x8);
+      return v.toString(16);
+    });
+  }
+
+  /* Regla #61: TTL de inactividad — Cmd+Shift+R NO limpia sessionStorage; sin
+   * TTL la Simple Memory del agente arrastra la conversación vieja. */
+  var SESSION_TTL_MS = 30 * 60 * 1000;
+  var SS_PREFIX = 'khiya_';
+  function getSessionId() {
+    var s = sessionStorage.getItem(SS_PREFIX + 'session_id');
+    var last = parseInt(sessionStorage.getItem(SS_PREFIX + 'session_last') || '0', 10);
+    var now = Date.now();
+    if (!s || (last && (now - last) > SESSION_TTL_MS)) {
+      s = uuid();
+      sessionStorage.setItem(SS_PREFIX + 'session_id', s);
+      sessionStorage.removeItem(SS_PREFIX + 'messages');
+    }
+    sessionStorage.setItem(SS_PREFIX + 'session_last', String(now));
+    return s;
+  }
+  function resetSession() {
+    sessionStorage.removeItem(SS_PREFIX + 'session_id');
+    sessionStorage.removeItem(SS_PREFIX + 'session_last');
+    sessionStorage.removeItem(SS_PREFIX + 'messages');
+    return getSessionId();
+  }
+
+  /* Persistencia de mensajes: sobreviven al refresh, no al cerrar la pestaña */
+  function loadMessages() {
+    try { return JSON.parse(sessionStorage.getItem(SS_PREFIX + 'messages') || '[]'); }
+    catch (e) { return []; }
+  }
+  function saveMessage(role, text) {
+    try {
+      var m = loadMessages();
+      m.push({ role: role, text: text });
+      if (m.length > 60) m = m.slice(-60);
+      sessionStorage.setItem(SS_PREFIX + 'messages', JSON.stringify(m));
+    } catch (e) { /* quota: silencioso */ }
+  }
+
+  /* ---------------- CSS inyectado ----------------
+   * Regla #15: CSS defensivo para <img> (librerías emoji del sitio convierten
+   * unicode a <img>; sin esto un 👋 sale de 600px) + fuentes emoji en la pila. */
+  var CSS = [
+    /* --ijv-text es FIJO a proposito (regla de Nacho): las letras de los mensajes
+     * del agente van SIEMPRE en negro, nunca en un color de marca. El secundario
+     * queda solo para usos decorativos (gradiente del cal, toast). */
+    ':root{--ijv-primary:' + CFG.primary + ';--ijv-secondary:' + CFG.secondary + ';--ijv-accent:' + CFG.accent + ';--ijv-text:#111111;}',
+    '.ijv-launcher{position:fixed;bottom:22px;right:22px;height:60px;padding:0 22px;border-radius:30px;background:#fff;color:var(--ijv-primary);border:0;cursor:pointer;box-shadow:0 10px 30px rgba(0,0,0,.28);display:flex;align-items:center;justify-content:center;z-index:2147483000;transition:transform .2s ease}',
+    '.ijv-launcher:hover{transform:scale(1.05)}',
+    /* Los logos (launcher y encabezado) blindados igual que las fotos: es la
+     * MISMA familia de bug que la regla #15 — un `img{width:100%!important}`
+     * global del sitio del cliente le ganaba al `width:auto` de aquí y
+     * deformaba el logo (el del encabezado se comía media ventana del chat).
+     * Verificado en vivo con un sitio anfitrión hostil. */
+    '.ijv-launcher img{height:36px!important;width:auto!important;max-width:none!important;display:block!important;object-fit:contain}',
+    '.ijv-root *,.ijv-root *::before,.ijv-root *::after{box-sizing:border-box}',
+    '.ijv-root{position:fixed;bottom:100px;right:22px;width:380px;max-width:calc(100vw - 24px);height:600px;max-height:calc(100vh - 120px);background:#fff;border-radius:18px;box-shadow:0 20px 60px rgba(0,0,0,.25);display:flex;flex-direction:column;overflow:hidden;z-index:2147483000;font-family:' + CFG.fontFamily + ';color:var(--ijv-text);transform:translateY(20px);opacity:0;pointer-events:none;transition:transform .25s ease,opacity .2s ease}',
+    '.ijv-root.ijv-open{transform:translateY(0);opacity:1;pointer-events:auto}',
+    '.ijv-head{background:var(--ijv-primary);color:#fff;padding:14px 16px;display:flex;align-items:center;gap:12px}',
+    '.ijv-head img{height:44px!important;width:auto!important;max-width:none!important;background:#fff;border-radius:10px;padding:6px 10px;flex-shrink:0;display:block!important}',
+    '.ijv-head .ijv-title{font-weight:700;font-size:15px;line-height:1.2}',
+    '.ijv-head .ijv-sub{font-size:12px;opacity:.85}',
+    '.ijv-head .ijv-actions{margin-left:auto;display:flex;gap:6px}',
+    '.ijv-head button{background:rgba(255,255,255,.15);border:0;color:#fff;width:30px;height:30px;border-radius:50%;cursor:pointer;display:flex;align-items:center;justify-content:center;font-size:15px}',
+    '.ijv-head button:hover{background:rgba(255,255,255,.28)}',
+    '.ijv-msgs{flex:1;overflow-y:auto;padding:16px;background:#FAFAFA;display:flex;flex-direction:column;gap:10px;scroll-behavior:smooth}',
+    '.ijv-msg{max-width:84%;padding:10px 13px;border-radius:14px;font-size:14px;line-height:1.45;word-wrap:break-word}',
+    '.ijv-msg p{margin:0 0 6px}.ijv-msg p:last-child{margin:0}',
+    '.ijv-msg ul{margin:4px 0 4px 18px;padding:0}.ijv-msg li{margin:2px 0}',
+    '.ijv-msg a{color:var(--ijv-primary);text-decoration:underline}',
+    '.ijv-msg code{background:rgba(0,0,0,.08);padding:1px 5px;border-radius:4px;font-size:13px}',
+    '.ijv-msg img{max-width:1.2em!important;max-height:1.2em!important;display:inline-block!important;vertical-align:text-bottom!important}',
+    /* Fotos que manda el agente. La regla de arriba aplasta CUALQUIER <img> a
+     * 1.2em para defenderse de las librerías de emoji del sitio (regla #15);
+     * esta gana por especificidad y solo alcanza a las fotos que pinta el
+     * widget. Los !important son contra un `img{width:100%!important}` global
+     * del sitio del cliente, que si no deforma la foto. */
+    /* `aspect-ratio:auto 4/3` reserva el hueco con el alto FINAL desde el primer
+     * frame: mientras la imagen no tiene proporción natural (o sea, mientras
+     * carga) vale el 4/3; apenas llega manda la proporción real de la imagen, así
+     * que una foto vertical o panorámica se ve bien igual. Sin esto la burbuja
+     * crecía de golpe al cargar y empujaba el texto. */
+    '.ijv-msg img.ijv-foto{display:block!important;width:100%!important;max-width:100%!important;max-height:none!important;height:auto!important;aspect-ratio:auto 4 / 3;vertical-align:baseline!important;border-radius:10px;margin:6px 0;background:rgba(0,0,0,.05)}',
+    '.ijv-msg img.ijv-foto:first-child{margin-top:0}',
+    '.ijv-msg img.ijv-foto:last-child{margin-bottom:0}',
+    '.ijv-msg.ijv-con-foto{max-width:92%}',
+    '.ijv-bot{align-self:flex-start;background:#fff;border:1px solid #E8E8E8;border-top-left-radius:4px;color:var(--ijv-text)}',
+    '.ijv-user{align-self:flex-end;background:var(--ijv-primary);color:#fff;border-top-right-radius:4px}',
+    '.ijv-user a{color:#fff}',
+    '.ijv-typing{align-self:flex-start;display:flex;gap:4px;padding:10px 14px;background:#fff;border:1px solid #E8E8E8;border-radius:14px;border-top-left-radius:4px}',
+    '.ijv-typing span{width:7px;height:7px;background:var(--ijv-primary);border-radius:50%;opacity:.4;animation:ijvBlink 1.2s infinite}',
+    '.ijv-typing span:nth-child(2){animation-delay:.2s}.ijv-typing span:nth-child(3){animation-delay:.4s}',
+    '@keyframes ijvBlink{0%,80%,100%{opacity:.3;transform:translateY(0)}40%{opacity:1;transform:translateY(-3px)}}',
+    '.ijv-cta{display:flex;gap:8px;flex-wrap:wrap;margin:4px 0 6px}',
+    '.ijv-pill{background:var(--ijv-accent);color:var(--ijv-primary);border:1px solid rgba(0,0,0,.08);padding:6px 12px;border-radius:999px;font-size:12.5px;cursor:pointer;font-weight:600;transition:all .15s;font-family:inherit}',
+    '.ijv-pill:hover{background:var(--ijv-primary);color:#fff;border-color:var(--ijv-primary)}',
+    '.ijv-form{background:#fff;border:1px solid #E8E8E8;border-radius:12px;padding:14px;margin:8px 0;display:flex;flex-direction:column;gap:8px;align-self:stretch}',
+    '.ijv-form h4{margin:0 0 4px;font-size:14px;color:var(--ijv-text)}',
+    '.ijv-form input,.ijv-form textarea{width:100%;padding:9px 11px;border:1px solid #D8D8D8;border-radius:8px;font-size:13.5px;font-family:inherit;color:var(--ijv-text);background:#fff}',
+    '.ijv-form input:focus,.ijv-form textarea:focus{outline:none;border-color:var(--ijv-primary)}',
+    '.ijv-form button{background:var(--ijv-primary);color:#fff;border:0;padding:10px;border-radius:8px;font-weight:600;cursor:pointer;font-size:13.5px;font-family:inherit}',
+    '.ijv-form button:disabled{opacity:.6;cursor:wait}',
+    '.ijv-form .ijv-hp{display:none!important}',
+    '.ijv-form .ijv-legal{margin:0;font-size:10.5px;line-height:1.45;color:#8a8a8a}',
+    '.ijv-form .ijv-legal a{color:var(--ijv-primary);text-decoration:underline}',
+    '.ijv-cal{background:linear-gradient(135deg,var(--ijv-primary),var(--ijv-secondary));border-radius:12px;padding:16px;margin:8px 0;align-self:stretch;color:#fff}',
+    '.ijv-cal p{margin:0 0 10px;font-size:13.5px;line-height:1.45}',
+    '.ijv-cal a{display:inline-block;background:#fff;color:var(--ijv-primary);font-weight:700;padding:9px 16px;border-radius:8px;text-decoration:none;font-size:13.5px}',
+    '.ijv-input{display:flex;gap:8px;padding:12px;border-top:1px solid #E8E8E8;background:#fff;align-items:flex-end}',
+    '.ijv-input textarea{flex:1;border:1px solid #D8D8D8;border-radius:12px;padding:10px 12px;font-family:inherit;font-size:14px;resize:none;max-height:100px;min-height:40px;color:var(--ijv-text)}',
+    '.ijv-input textarea:focus{outline:none;border-color:var(--ijv-primary)}',
+    '.ijv-input button{background:var(--ijv-primary);color:#fff;border:0;width:40px;height:40px;border-radius:50%;cursor:pointer;display:flex;align-items:center;justify-content:center;flex-shrink:0}',
+    '.ijv-input button:disabled{opacity:.5;cursor:not-allowed}',
+    '.ijv-input button svg{width:18px;height:18px;fill:#fff}',
+    '.ijv-foot{padding:8px 12px 10px;background:#fff;border-top:1px solid #E8E8E8;text-align:center;font-size:10.5px;color:#8a8a8a;line-height:1.5}',
+    '.ijv-foot a{color:var(--ijv-primary);text-decoration:none;font-weight:600}',
+    '.ijv-foot a:hover{text-decoration:underline}',
+    '.ijv-foot .ijv-foot-powered{display:block;margin-top:3px;font-size:10px;color:#9a9a9a}',
+    '.ijv-foot .ijv-foot-powered a{color:#9a9a9a;font-weight:500}',
+    '.ijv-toast{position:absolute;top:70px;left:50%;transform:translateX(-50%);background:var(--ijv-secondary);color:#fff;padding:8px 14px;border-radius:8px;font-size:12.5px;opacity:0;transition:opacity .2s;pointer-events:none}',
+    '.ijv-toast.ijv-show{opacity:.95}',
+    '@media (max-width:480px){.ijv-root{width:calc(100vw - 16px);height:calc(100vh - 90px);bottom:80px;right:8px}.ijv-launcher{bottom:16px;right:16px;height:54px;padding:0 18px}.ijv-launcher img{height:32px!important}}'
+  ].join('');
+
+  /* ---------------- Render de la UI ---------------- */
+  var styleEl = document.createElement('style');
+  styleEl.textContent = CSS;
+  document.head.appendChild(styleEl);
+
+  var launcher = document.createElement('button');
+  launcher.className = 'ijv-launcher';
+  launcher.setAttribute('aria-label', 'Abrir chat ' + CFG.clientName);
+  launcher.innerHTML = '<img src="' + escapeHtml(CFG.logoUrl) + '" alt="' + escapeHtml(CFG.clientName) + '" />';
+  document.body.appendChild(launcher);
+
+  var root = document.createElement('div');
+  root.className = 'ijv-root';
+  root.setAttribute('role', 'dialog');
+  root.setAttribute('aria-label', 'Chat de ' + CFG.clientName);
+  root.innerHTML =
+    '<div class="ijv-head">' +
+      '<img src="' + escapeHtml(CFG.logoUrl) + '" alt="' + escapeHtml(CFG.clientName) + '" />' +
+      '<div>' +
+        '<div class="ijv-title">' + escapeHtml(CFG.clientName) + '</div>' +
+        '<div class="ijv-sub">' + escapeHtml(CFG.agentName) + ' · ' + escapeHtml(CFG.headerSubtitle) + '</div>' +
+      '</div>' +
+      '<div class="ijv-actions">' +
+        '<button type="button" class="ijv-reset" aria-label="Reiniciar conversación" title="Nueva conversación">⟳</button>' +
+        '<button type="button" class="ijv-close" aria-label="Cerrar chat" title="Cerrar">✕</button>' +
+      '</div>' +
+      '<div class="ijv-toast">Conversación reiniciada</div>' +
+    '</div>' +
+    '<div class="ijv-msgs" aria-live="polite" aria-atomic="false"></div>' +
+    '<div class="ijv-input">' +
+      '<textarea rows="1" maxlength="2000" placeholder="Escribe tu mensaje…" aria-label="Escribe tu mensaje"></textarea>' +
+      '<button type="button" class="ijv-send" aria-label="Enviar">' +
+        '<svg viewBox="0 0 24 24"><path d="M2.01 21L23 12 2.01 3 2 10l15 2-15 2z"/></svg>' +
+      '</button>' +
+    '</div>' +
+    '<div class="ijv-foot">' +
+      'Al usar este chat aceptas la <a href="' + escapeHtml(CFG.privacyUrl) + '" target="_blank" rel="noopener">política de privacidad</a> de ' + escapeHtml(CFG.clientName) + '.' +
+      '<span class="ijv-foot-powered"><a href="https://ijvagency.com/" target="_blank" rel="noopener">Powered by IJV</a></span>' +
+    '</div>';
+  document.body.appendChild(root);
+
+  /* Logo con fallback: si la URL del logo falla (típico en demos con dominio
+   * ficticio, o si el sitio del cliente mueve el archivo), el launcher cae a un
+   * ícono de chat y el header oculta la imagen rota — nunca se ve un img roto. */
+  var CHAT_ICON = '<svg viewBox="0 0 24 24" width="30" height="30" fill="currentColor" aria-hidden="true"><path d="M12 3C6.48 3 2 6.94 2 11.5c0 2.3 1.13 4.38 2.97 5.88L4 21l4.02-1.6c1.2.38 2.5.6 3.98.6 5.52 0 10-3.94 10-8.5S17.52 3 12 3z"/></svg>';
+  var lImg = launcher.querySelector('img');
+  if (lImg) {
+    var lFallback = function () { launcher.innerHTML = CHAT_ICON; };
+    lImg.onerror = lFallback;
+    if (lImg.complete && lImg.naturalWidth === 0) lFallback();
+  }
+  var hImg = root.querySelector('.ijv-head img');
+  if (hImg) {
+    var hFallback = function () { hImg.style.display = 'none'; };
+    hImg.onerror = hFallback;
+    if (hImg.complete && hImg.naturalWidth === 0) hFallback();
+  }
+
+  var $msgs  = root.querySelector('.ijv-msgs');
+  var $input = root.querySelector('textarea');
+  var $send  = root.querySelector('.ijv-send');
+  var $close = root.querySelector('.ijv-close');
+  var $reset = root.querySelector('.ijv-reset');
+  var $toast = root.querySelector('.ijv-toast');
+
+  var isOpen = false;
+  var isBusy = false;
+  var welcomed = false;
+
+  /* Regla #19: rAF obligatorio — sin él Safari/iOS deja el scroll anclado
+   * arriba mientras el bot escribe. */
+  function scrollToBottom() {
+    $msgs.scrollTop = $msgs.scrollHeight;
+    if (typeof requestAnimationFrame === 'function') {
+      requestAnimationFrame(function () { $msgs.scrollTop = $msgs.scrollHeight; });
+    }
+  }
+  function showToast(t) {
+    $toast.textContent = t;
+    $toast.classList.add('ijv-show');
+    setTimeout(function () { $toast.classList.remove('ijv-show'); }, 1800);
+  }
+  function pushUser(text, opts) {
+    var div = document.createElement('div');
+    div.className = 'ijv-msg ijv-user';
+    div.textContent = text;
+    $msgs.appendChild(div);
+    scrollToBottom();
+    if (!opts || !opts.skipSave) saveMessage('user', text);
+  }
+  function pushBot(text, opts) {
+    opts = opts || {};
+    var div = document.createElement('div');
+    div.className = 'ijv-msg ijv-bot';
+    $msgs.appendChild(div);
+    if (!opts.skipSave) saveMessage('bot', text);
+    if (CFG.typewriter && !opts.instant) {
+      typewrite(div, text);
+    } else {
+      renderBot(div, text);
+      scrollToBottom();
+    }
+    return div;
+  }
+  /* Typewriter: re-parsea markdown en cada step y scrollea con rAF (regla #19).
+   * Las líneas de foto NO se tipean: se tipea solo la prosa (sinFotos) y las
+   * imágenes aparecen enteras al cerrar el mensaje. Si se tipearan, cada step
+   * recrearía el <img> (innerHTML se reemplaza completo 30 veces por segundo)
+   * y eso son decenas de descargas y parpadeo; además el usuario vería la URL
+   * cruda letra por letra. Sin fotos, sinFotos() devuelve el texto intacto y
+   * esto se comporta exactamente como siempre. */
+  function typewrite(div, fullText) {
+    var typed = sinFotos(fullText);
+    var i = 0;
+    var step = Math.max(1, Math.round(CFG.typewriterCps / 30));
+    var timer = setInterval(function () {
+      i += step;
+      if (i >= typed.length) {
+        clearInterval(timer);
+        renderBot(div, fullText);
+        scrollToBottom();
+        return;
+      }
+      div.innerHTML = parseMd(typed.slice(0, i));
+      scrollToBottom();
+    }, 33);
+  }
+  function pushCTA(buttons) {
+    var row = document.createElement('div');
+    row.className = 'ijv-cta';
+    buttons.forEach(function (b) {
+      var p = document.createElement('button');
+      p.type = 'button';
+      p.className = 'ijv-pill';
+      p.textContent = b.label;
+      p.addEventListener('click', b.onClick);
+      row.appendChild(p);
+    });
+    $msgs.appendChild(row);
+    scrollToBottom();
+    return row;
+  }
+  function showTyping() {
+    var t = document.createElement('div');
+    t.className = 'ijv-typing';
+    t.innerHTML = '<span></span><span></span><span></span>';
+    $msgs.appendChild(t);
+    scrollToBottom();
+    return t;
+  }
+  function removeEl(el) { if (el && el.parentNode) el.parentNode.removeChild(el); }
+
+  /* ---------------- Call al webhook del agente ---------------- */
+  function callAgent(message, attempt) {
+    attempt = attempt || 0;
+    var ctrl = new AbortController();
+    var timer = setTimeout(function () { ctrl.abort(); }, CFG.timeoutMs);
+    return fetch(CFG.webhook, {
+      method: 'POST',
+      headers: { 'Content-Type': 'application/json' },
+      body: JSON.stringify({
+        message: message,
+        sessionId: getSessionId(),
+        origin: window.location.origin,
+        channel: 'web'
+      }),
+      signal: ctrl.signal
+    })
+    .then(function (r) {
+      clearTimeout(timer);
+      if (!r.ok) throw new Error('HTTP ' + r.status);
+      return r.json();
+    })
+    .catch(function (err) {
+      clearTimeout(timer);
+      if (attempt < CFG.maxRetries) return callAgent(message, attempt + 1);
+      throw err;
+    });
+  }
+
+  /* ---------------- Lead form (honeypot anti-bot) ---------------- */
+  function showLeadForm(prefill) {
+    if ($msgs.querySelector('.ijv-form')) { scrollToBottom(); return; }
+    prefill = prefill || {};
+    var form = document.createElement('form');
+    form.className = 'ijv-form';
+    form.innerHTML =
+      '<h4>Déjanos tus datos y te contactamos</h4>' +
+      '<input type="text" name="nombre" placeholder="Nombre completo *" required value="' + escapeHtml(prefill.nombre || '') + '">' +
+      '<input type="email" name="email" placeholder="Correo electrónico *" required value="' + escapeHtml(prefill.email || '') + '">' +
+      '<input type="tel" name="telefono" placeholder="Teléfono / WhatsApp (opcional)" value="' + escapeHtml(prefill.telefono || '') + '">' +
+      '<textarea name="consulta" rows="2" placeholder="Cuéntanos brevemente (opcional)"></textarea>' +
+      '<input type="text" name="hp" class="ijv-hp" tabindex="-1" autocomplete="off">' +
+      /* Línea legal del formulario: el footer del chat enlaza la política, pero el
+       * formulario es donde el usuario ENTREGA sus datos — ahí tiene que estar el
+       * enlace (regla #14, misma lógica) y el recordatorio de qué NO mandar por
+       * este medio. La segunda frase se ajusta al vertical: un prestador de salud
+       * (legal.datos_salud) pide explícitamente no enviar estudios clínicos. */
+      '<p class="ijv-legal">Al enviar aceptas el tratamiento de tus datos conforme al ' +
+        '<a href="' + escapeHtml(CFG.privacyUrl) + '" target="_blank" rel="noopener">aviso de privacidad</a>. ' +
+        'No compartas por este medio información sensible ni documentos personales.</p>' +
+      '<button type="submit">Enviar</button>';
+    $msgs.appendChild(form);
+    scrollToBottom();
+
+    form.addEventListener('submit', function (e) {
+      e.preventDefault();
+      var btn = form.querySelector('button[type="submit"]');
+      btn.disabled = true;
+      btn.textContent = 'Enviando…';
+      var fd = new FormData(form);
+      fetch(CFG.leadsWebhook, {
+        method: 'POST',
+        headers: { 'Content-Type': 'application/json' },
+        body: JSON.stringify({
+          nombre: fd.get('nombre'),
+          email: fd.get('email'),
+          telefono: fd.get('telefono'),
+          consulta: fd.get('consulta'),
+          hp: fd.get('hp'),
+          session_id: getSessionId(),
+          origin: window.location.origin
+        })
+      })
+      .then(function (r) { if (!r.ok) throw new Error('HTTP ' + r.status); return r; })
+      .then(function () {
+        removeEl(form);
+        pushBot('¡Listo! Recibimos tus datos. El equipo de ' + CFG.clientName + ' te contacta muy pronto.', { instant: true });
+        afterLeadCTA();
+      })
+      .catch(function () {
+        btn.disabled = false;
+        btn.textContent = 'Reintentar';
+        pushBot('Hubo un problema al enviar. Por favor intenta de nuevo.', { instant: true });
+      });
+    });
+  }
+
+  /* Regla #20: el usuario que dejó datos está CALIENTE — no cerrar con
+   * "te escribimos pronto" seco: CTA inmediato a Calendly / WhatsApp. */
+  function afterLeadCTA() {
+
+
+  }
+
+  /* ---------------- Intent helpers ---------------- */
+
+  function wantsContactForm(text) {
+    return /\b(lead|llama(me|r)|mis datos|dejo mis datos|d[ée]jame datos|quiero que me contacten)\b/i.test(text || '');
+  }
+
+  /* ---------------- Envío de mensajes ---------------- */
+  function send(text) {
+    text = (text || '').trim();
+    if (!text || isBusy) return;
+    pushUser(text);
+    $input.value = '';
+    autoSize();
+    isBusy = true;
+    $send.disabled = true;
+
+    var typing = showTyping();
+
+    callAgent(text)
+      .then(function (data) {
+        removeEl(typing);
+        var reply = (data && (data.output || data.response || data.text)) || 'Disculpa, no pude procesar tu mensaje. ¿Puedes reformularlo?';
+        pushBot(reply);
+
+        var showsForm = (data && (data.lead_intent || data.showForm)) || wantsContactForm(text);
+        var wantsContactBtn = /\b(equipo|contactar|asesor|coordinar)\b/i.test(reply);
+        var ctas = [];
+
+        /* Regla #18: botón persistente, NUNCA auto-open que tape la respuesta */
+        if (wantsContactBtn && !showsForm) {
+          ctas.push({ label: 'Contactar al equipo', onClick: function () { showLeadForm({ nombre: data && data.nombre, email: data && data.email, telefono: data && data.telefono }); } });
+        }
+        if (ctas.length) pushCTA(ctas);
+        if (showsForm) showLeadForm({ nombre: data && data.nombre, email: data && data.email, telefono: data && data.telefono });
+      })
+      .catch(function () {
+        removeEl(typing);
+        pushBot('Ups, tuve un problema de conexión. ¿Puedes intentarlo de nuevo?', { instant: true });
+
+      })
+      .then(function () {
+        isBusy = false;
+        $send.disabled = false;
+        $input.focus();
+      });
+  }
+
+  /* ---------------- Auto-resize textarea ---------------- */
+  function autoSize() {
+    $input.style.height = 'auto';
+    $input.style.height = Math.min($input.scrollHeight, 100) + 'px';
+  }
+  $input.addEventListener('input', autoSize);
+  $input.addEventListener('keydown', function (e) {
+    if (e.key === 'Enter' && !e.shiftKey) {
+      e.preventDefault();
+      send($input.value);
+    }
+  });
+  $send.addEventListener('click', function () { send($input.value); });
+
+  /* ---------------- Welcome + quick buttons ---------------- */
+  function showWelcome() {
+    /* El welcome NO pasa por send(): jamás dispara detección de lead (regla #18) */
+    pushBot(CFG.welcomeMessage, { instant: true, skipSave: true });
+    if (QUICK_BUTTONS.length) {
+      pushCTA(QUICK_BUTTONS.map(function (b) {
+        return { label: b.label, onClick: function () { send(b.mensaje); } };
+      }));
+    }
+  }
+  function restoreHistory() {
+    var hist = loadMessages();
+    if (!hist.length) return false;
+    hist.forEach(function (m) {
+      if (m.role === 'user') pushUser(m.text, { skipSave: true });
+      else pushBot(m.text, { instant: true, skipSave: true });
+    });
+    return true;
+  }
+
+  /* ---------------- Open / close / reset ---------------- */
+  function openChat() {
+    isOpen = true;
+    root.classList.add('ijv-open');
+    launcher.style.display = 'none';
+    if (!welcomed) {
+      welcomed = true;
+      getSessionId(); /* aplica TTL antes de restaurar */
+      if (!restoreHistory()) showWelcome();
+    }
+    setTimeout(function () { $input.focus(); }, 200);
+  }
+  function closeChat() {
+    isOpen = false;
+    root.classList.remove('ijv-open');
+    launcher.style.display = 'flex';
+  }
+  launcher.addEventListener('click', openChat);
+  $close.addEventListener('click', closeChat);
+  $reset.addEventListener('click', function () {
+    resetSession();
+    $msgs.innerHTML = '';
+    showToast('Conversación reiniciada');
+    setTimeout(showWelcome, 250);
+  });
+
+  /* ---------------- API pública opcional ---------------- */
+  window.khiyaAgent = {
+    open:  openChat,
+    close: closeChat,
+    reset: function () { $reset.click(); },
+    send:  send
+  };
+})();
+
+  </script>
+</body>
+</html>
